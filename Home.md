@@ -49,4 +49,4 @@ The steps to deploy the application are the following:
 By default, Rserve will start the server listening on the 6311 port. You can change it if you prefer to use another port with the parameter **port** (and setting the corresponding one in the application property Rserve.port):<br>
 `Rserve(port=6312)`
 
-Check if you have the indexes for each product you have configured for the **LD-eval**. The elastic indexes accessed by this component are indexes containing metrics and factors (see detailed information at [Elasticsearch Indexes](https://github.com/learning-dashboard/LD-learning-dashboard/wiki/Elasticsearch-Indexes))
+Check if you have the indexes for each product you have configured for the **LD-eval**. The MongoDB collections accessed by this component are indexes containing metrics and factors (see detailed information at [MongoDB Collections](https://github.com/learning-dashboard/LD-learning-dashboard/wiki/Elasticsearch-Indexes))
