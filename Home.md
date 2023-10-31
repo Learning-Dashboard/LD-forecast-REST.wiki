@@ -9,7 +9,7 @@ The requisites to deploy Learning Dashboard Forecast Rest are:
     * (Optional step) For Linux, the installation of the "prophet" package can be speeded up installing the "rstan" binaries beforehand. [RStan on Linux ( Section "Installing from the repository")](https://github.com/stan-dev/rstan/wiki/Installing-RStan-on-Linux)
 
 ## Deployment Steps
-The installation package should contain 5 war files and one text file containing some R scripts:
+The installation package should contain 1 war file and one or more R scripts:
 * **qrapids-forescast-rest-X.Y.X.war**
 * **TimeSeriesFunctions-X.Y.X.R** 
 
