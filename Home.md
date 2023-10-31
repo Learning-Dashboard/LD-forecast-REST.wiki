@@ -17,7 +17,7 @@ The steps to deploy the application are the following:
 
 1. Deploy **qrapids-forescast-rest-X.Y.X.war** in your Web Server
 
-2. Copy **TimeSeriesFunctions-X.Y.X.R** to an accesible folder (RSCRIP_FOLDER). **Note**: You can use the APACHE version of the scripts (included in the installation package), including only one forecasting method, or use the GPL version of the scripts containing the complete set of forecasting methods, available in the [forecast-R_script repository](https://github.com/learning-dashboard/LD-forecast-Rscript)
+2. Copy **TimeSeriesFunctions-X.Y.X.R** to an accesible folder (RSCRIP_FOLDER). **Note**: You can use the APACHE version of the scripts (included in the installation package), including only one forecasting method, or use the GPL version of the scripts containing the complete set of forecasting methods, both available in the [forecast-R_script repository](https://github.com/learning-dashboard/LD-forecast-Rscript)
 
 3. Configure R script file, setting the correponding values in the following application.properties file: <br>
 `Rserve.host=<RSERVER IP>`<br>
@@ -26,7 +26,7 @@ The steps to deploy the application are the following:
 
 4. Installing the required R packages from an R console, depending on the .R script file you have deployed:<br>
 
-5. If you deployed the .R script file (APACHE version) included in the installation package:<br>
+5. If you deployed the .R script file (APACHE version) from [LD-forecast-R_script](https://github.com/learning-dashboard/LD-forecast-R_script):<br>
 `install.packages("devtools")`<br>
 `library(devtools)`<br>
 `install_version("prophet", version="0.4")`<br>
