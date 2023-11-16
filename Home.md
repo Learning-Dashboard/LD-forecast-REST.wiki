@@ -17,7 +17,7 @@ The steps to deploy the application are the following:
 
 1. Deploy **qrapids-forescast-rest.war** in your Web Server
 
-2. Copy **TimeSeriesFunctions.R** to an accesible folder (RSCRIP_FOLDER). **Note**: You can use the APACHE version of the scripts (included in the installation package), including only one forecasting method, or use the GPL version of the scripts containing the complete set of forecasting methods, both available in the [forecast-R_script repository](https://github.com/learning-dashboard/LD-forecast-Rscript)
+2. Copy **TimeSeriesFunctions.R** to an accesible folder (RSCRIP_FOLDER). **Note**: You can use the APACHE version of the scripts (included in the installation package), including only one forecasting method, or use the GPL version of the scripts containing the complete set of forecasting methods, both available in the [forecast-RScript repository](https://github.com/learning-dashboard/LD-forecast-Rscript)
 
 3. Configure R script file, setting the correponding values in the following application.properties file: <br>
 `Rserve.host=<RSERVER IP>`<br>
@@ -26,14 +26,14 @@ The steps to deploy the application are the following:
 
 4. Installing the required R packages from an R console, depending on the .R script file you have deployed:<br>
 
-5. If you deployed the .R script file (APACHE version) from [LD-forecast-R_script](https://github.com/learning-dashboard/LD-forecast-R_script):<br>
+5. If you deployed the .R script file (APACHE version) from [LD-forecast-RScript](https://github.com/learning-dashboard/LD-forecast-RScript):<br>
 `install.packages("devtools")`<br>
 `library(devtools)`<br>
 `install_version("prophet", version="0.4")`<br>
 `install_version("Rserve", version="1.7-3.1")`<br>
 `install_version("mongolite", version="2.7.2")`<br>
 
-6. If you deployed the .R script file (GPL version) from [LD-forecast-R_script](https://github.com/learning-dashboard/LD-forecast-R_script) repository:<br>
+6. If you deployed the .R script file (GPL version) from [LD-forecast-RScript](https://github.com/learning-dashboard/LD-forecast-RScript) repository:<br>
 `install.packages("devtools")`<br>
 `library(devtools)`<br>
 `install_version("forecast", version="8.7")`<br>
