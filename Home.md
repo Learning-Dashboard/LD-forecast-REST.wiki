@@ -10,19 +10,19 @@ The requisites to deploy Learning Dashboard Forecast Rest are:
 
 ## Deployment Steps
 The installation package should contain 1 war file and one or more R scripts:
-* **qrapids-forescast-rest-X.Y.X.war**
-* **TimeSeriesFunctions-X.Y.X.R** 
+* **qrapids-forescast-rest.war**
+* **TimeSeriesFunctions.R** 
 
 The steps to deploy the application are the following:
 
-1. Deploy **qrapids-forescast-rest-X.Y.X.war** in your Web Server
+1. Deploy **qrapids-forescast-rest.war** in your Web Server
 
-2. Copy **TimeSeriesFunctions-X.Y.X.R** to an accesible folder (RSCRIP_FOLDER). **Note**: You can use the APACHE version of the scripts (included in the installation package), including only one forecasting method, or use the GPL version of the scripts containing the complete set of forecasting methods, both available in the [forecast-R_script repository](https://github.com/learning-dashboard/LD-forecast-Rscript)
+2. Copy **TimeSeriesFunctions.R** to an accesible folder (RSCRIP_FOLDER). **Note**: You can use the APACHE version of the scripts (included in the installation package), including only one forecasting method, or use the GPL version of the scripts containing the complete set of forecasting methods, both available in the [forecast-R_script repository](https://github.com/learning-dashboard/LD-forecast-Rscript)
 
 3. Configure R script file, setting the correponding values in the following application.properties file: <br>
 `Rserve.host=<RSERVER IP>`<br>
 `Rserve.port=<RSERVER PORT>`<br>
-`Rscripts.location=<RSCRIPT_FOLDER>/TimeSeriesFunctions-X.Y.X.R`
+`Rscripts.location=<RSCRIPT_FOLDER>/TimeSeriesFunctions.R`
 
 4. Installing the required R packages from an R console, depending on the .R script file you have deployed:<br>
 
